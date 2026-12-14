@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI Case Study | 김령균 포트폴리오</title>
+  <meta name="description" content="flatmap_v2 UI 개선 사례와, 이 포트폴리오 사이트에 적용한 UI 원칙과 근거.">
+  <meta name="theme-color" content="#2563EB">
+  <script>document.documentElement.className += " js";</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231D4ED8%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 font-weight=%22800%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22%3E%EB%A0%B9%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">령</span>령균<span class="dot">.dev</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list"><span class="bars" aria-hidden="true"><i></i><i></i></span>메뉴</button>
+      <nav aria-label="주요 메뉴">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html#about">소개</a></li>
+          <li><a href="index.html#projects">프로젝트</a></li>
+          <li><a href="index.html#skills">기술 스택</a></li>
+          <li><a href="case-study.html" aria-current="page">UI Case Study</a></li>
+          <li><a href="index.html#contact">연락처</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="xp-bar" aria-hidden="true"><i></i></div>
+  </header>
+
+  <nav class="hud" aria-label="섹션 진행">
+    <div class="hud-xp" aria-hidden="true"><span>XP</span><b class="hud-pct">0%</b></div>
+    <ol>
+      <li><a href="#cs-top"><i></i><span>Start</span></a></li>
+      <li><a href="#overview"><i></i><span>Overview</span></a></li>
+      <li><a href="#screens"><i></i><span>Case</span></a></li>
+      <li><a href="#rationale"><i></i><span>Rationale</span></a></li>
+    </ol>
+  </nav>
+
+  <main id="main">
+
+    <section class="page-hero" id="cs-top" aria-labelledby="cs-title">
+      <canvas class="hero-net" aria-hidden="true"></canvas>
+      <div class="container reveal">
+        <span class="eyebrow">UI Case Study</span>
+        <h1 id="cs-title" class="t-display">UI 개선 사례와<br><span class="accent">설계 근거</span></h1>
+        <p class="lead">flatmap_v2의 UI 개선 사례와, 이 포트폴리오 사이트에 적용한 UI 원칙을 정리했습니다.</p>
+        <nav class="toc" aria-label="이 페이지의 목차">
+          <a class="tag" href="#overview">01 개요</a>
+          <a class="tag" href="#screens">02 개선 사례</a>
+          <a class="tag" href="#rationale">03 이 사이트의 설계 근거</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 01 개요 -->
+    <section class="section" id="overview" aria-labelledby="ov-title">
+      <div class="container grid">
+        <div class="col-5 reveal">
+          <div class="section-head">
+            <span class="eyebrow"><span class="num">01</span>Overview</span>
+            <h2 id="ov-title" class="t-heading">무엇을, 어떻게 개선했나</h2>
+          </div>
+        </div>
+        <div class="col-7 reveal" data-delay="1">
+          <div class="card">
+            <dl class="facts facts--lined" style="margin:0;">
+              <div><dt>대상</dt><dd>flatmap_v2 (FlatMap + SafetyRoad 통합). MVP 달성을 위해 최소한의 박스만 구현돼 있던 UI를 UI 수업에서 Figma로 재구성하고, 통합 때 적용</dd></div>
+              <div><dt>범위</dt><dd>
+                <span class="screen-list">
+                  <span class="tag tag--neutral">메인화면</span><span class="tag tag--neutral">검색창</span><span class="tag tag--neutral">시설 버튼</span><span class="tag tag--neutral">경로 결과</span><span class="tag tag--neutral">위험구역 알림</span>
+                </span>
+              </dd></div>
+              <div><dt>배경</dt><dd>기존 UI는 화면의 틀을 잡기 위해 디자인을 AI에 맡겨 만든 것이라, 누가 봐도 AI가 만든 사이트라는 인상을 줬습니다. 그래서 실제 사용자가 편하게 쓸 수 있도록 UI를 다시 설계하고 구현했습니다.</dd></div>
+              <div><dt>도구</dt><dd>Figma</dd></div>
+              <div><dt>내 역할</dt><dd>UI 수업에서 Figma로 화면을 재구성하고, flatmap_v2를 만들며 그 UI를 적용</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 개선 사례 -->
+    <section class="section section--tint" id="screens" aria-labelledby="screens-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">02</span>Improvement</span>
+          <h2 id="screens-title" class="t-heading">개선 사례</h2>
+        </div>
+        <article class="card eval-card reveal" aria-labelledby="e1-title">
+          <h3 id="e1-title" class="t-sub">메인화면</h3>
+          <dl class="facts facts--lined" style="margin-top: var(--s2);">
+            <div><dt>문제</dt><dd>기능이 탭 3개(경로찾기 · 오르막길 · 안전정보)에 나뉘어 있어, 경로를 찾으면서 다른 정보를 보려면 탭을 오가야 했습니다.</dd></div>
+            <div><dt>개선</dt><dd>지도 화면 하나에 검색 칸, 경로 기준 카드 4개, 보행 유형 선택을 모았습니다.</dd></div>
+          </dl>
+          <div class="ba">
+            <figure>
+              <span class="label label--before">Before</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 전</span></div>
+                <div class="browser-view browser-view--tall"><button type="button" class="shot-btn" data-diagram="assets/img/case/main-before.webp" data-original="assets/img/case/main-before.webp" data-title="메인화면 · 개선 전" aria-label="메인화면 개선 전 화면 크게 보기"><img src="assets/img/case/main-before-thumb.webp" alt="옛 UI의 경로찾기 탭 첫 화면: 초록 헤더와 탭 3개(경로찾기 · 오르막길 · 안전정보), 출발지에 기본 주소가 들어 있음" width="720" height="960" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>경로찾기 탭 첫 화면. 출발·도착 입력 칸, 경로 기준 버튼 3개, 최근 검색</figcaption>
+            </figure>
+            <span class="ba-arrow" aria-hidden="true">→</span>
+            <figure>
+              <span class="label label--after">After</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 후</span></div>
+                <div class="browser-view browser-view--tall"><button type="button" class="shot-btn" data-diagram="assets/img/case/main-after.webp" data-original="assets/img/case/main-after.webp" data-title="메인화면 · 개선 후" aria-label="메인화면 개선 후 화면 크게 보기"><img src="assets/img/case/main-after-thumb.webp" alt="개선 UI의 메인 지도 화면: FlatMap 헤더, 출발·목적지 검색, 경로 기준 선택 카드" width="820" height="1093" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>메인 지도 화면 위쪽. 검색 칸, 경로 기준 카드 4개, 보행 유형</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="card eval-card reveal" aria-labelledby="e2-title">
+          <h3 id="e2-title" class="t-sub">검색창</h3>
+          <dl class="facts facts--lined" style="margin-top: var(--s2);">
+            <div><dt>문제</dt><dd>자동완성 목록이 입력 칸보다 좁고 글씨가 작아 읽기 어려웠고, 주소가 지번이라 위치를 알아보기 어려웠습니다.</dd></div>
+            <div><dt>개선</dt><dd>목록을 검색 칸 너비에 맞춰 크게 펼치고, 주소를 도로명으로 보여 줍니다.</dd></div>
+          </dl>
+          <div class="ba">
+            <figure>
+              <span class="label label--before">Before</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 전</span></div>
+                <div class="browser-view browser-view--tall"><button type="button" class="shot-btn" data-diagram="assets/img/case/search-before.webp" data-original="assets/img/case/search-before.webp" data-title="검색창 · 개선 전" aria-label="검색창 개선 전 화면 크게 보기"><img src="assets/img/case/search-before-thumb.webp" alt="옛 UI에서 출발지에 모란역을 입력했을 때의 자동완성 목록" width="720" height="960" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>출발지에 '모란역'을 입력했을 때의 자동완성</figcaption>
+            </figure>
+            <span class="ba-arrow" aria-hidden="true">→</span>
+            <figure>
+              <span class="label label--after">After</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 후</span></div>
+                <div class="browser-view browser-view--tall"><button type="button" class="shot-btn" data-diagram="assets/img/case/search-after.webp" data-original="assets/img/case/search-after.webp" data-title="검색창 · 개선 후" aria-label="검색창 개선 후 화면 크게 보기"><img src="assets/img/case/search-after-thumb.webp" alt="개선 UI에서 출발지에 모란역을 입력했을 때의 자동완성 목록" width="820" height="1093" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>출발지에 '모란역'을 입력했을 때의 자동완성</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="card eval-card reveal" aria-labelledby="e3-title">
+          <h3 id="e3-title" class="t-sub">시설 버튼</h3>
+          <dl class="facts facts--lined" style="margin-top: var(--s2);">
+            <div><dt>문제</dt><dd>지도 레이어 6개를 모두 켜면 마커가 지도를 덮어, 경로가 잘 보이지 않았습니다.</dd></div>
+            <div><dt>개선</dt><dd>경로를 검색한 뒤 필요한 시설만 골라 켤 수 있게 바꿨습니다.</dd></div>
+          </dl>
+          <div class="ba">
+            <figure>
+              <span class="label label--before">Before</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 전</span></div>
+                <div class="browser-view browser-view--tall"><button type="button" class="shot-btn" data-diagram="assets/img/case/layers-before.webp" data-original="assets/img/case/layers-before.webp" data-title="시설 버튼 · 개선 전" aria-label="시설 버튼 개선 전 화면 크게 보기"><img src="assets/img/case/layers-before-thumb.webp" alt="옛 UI의 안전정보 탭에서 지도 레이어 6개를 모두 켠 상태. 지도에서는 군집 마커와 아이콘이 경로와 지명을 가림" width="720" height="960" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>경로 검색 후 안전정보 탭에서 지도 레이어 6개를 모두 켠 상태 (눌러서 지도 보기)</figcaption>
+            </figure>
+            <span class="ba-arrow" aria-hidden="true">→</span>
+            <figure>
+              <span class="label label--after">After</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 후</span></div>
+                <div class="browser-view browser-view--tall"><button type="button" class="shot-btn" data-diagram="assets/img/case/layers-after.webp" data-original="assets/img/case/layers-after.webp" data-title="시설 버튼 · 개선 후" aria-label="시설 버튼 개선 후 화면 크게 보기"><img src="assets/img/case/layers-after-thumb.webp" alt="개선 UI에서 경로 검색 후 CCTV, 보안등, 경찰시설, 급경사지 경고 레이어를 켠 상태" width="820" height="1093" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>경로 검색 후 CCTV · 보안등 · 경찰시설 · 급경사지 경고 레이어를 켠 상태</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="card eval-card reveal" aria-labelledby="e4-title">
+          <h3 id="e4-title" class="t-sub">경로 결과 · 위험구역 알림</h3>
+          <dl class="facts facts--lined" style="margin-top: var(--s2);">
+            <div><dt>문제</dt><dd>"위험구간 1개"라는 표시만으로는 무엇이 왜 위험한지 알기 어려웠습니다.</dd></div>
+            <div><dt>개선</dt><dd>"붕괴위험 지정 급경사지"라는 이름과 경사 · 경로와의 거리를 경고 박스로 보여 줍니다.</dd></div>
+          </dl>
+          <div class="ba ba--stack">
+            <figure>
+              <span class="label label--before">Before</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 전</span></div>
+                <div class="browser-view browser-view--wide"><button type="button" class="shot-btn" data-diagram="assets/img/case/route-before.webp" data-original="assets/img/case/route-before.webp" data-title="경로 결과 · 위험구역 알림 · 개선 전" aria-label="경로 결과 · 위험구역 알림 개선 전 화면 크게 보기"><img src="assets/img/case/route-before-thumb.webp" alt="옛 UI의 경로 결과. 모란역에서 단대공원까지 경로와 위험구간 1개(단파길) 표시" width="1600" height="1200" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>모란역 → 단대공원, 기준 '안전 우선'. 위험구간 1개(단파길, 경사 17.8°, 경로에서 97m)</figcaption>
+            </figure>
+            <span class="ba-arrow" aria-hidden="true">→</span>
+            <figure>
+              <span class="label label--after">After</span>
+              <div class="browser">
+                <div class="browser-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">flatmap_v2 · 개선 후</span></div>
+                <div class="browser-view browser-view--wide"><button type="button" class="shot-btn" data-diagram="assets/img/case/route-after.webp" data-original="assets/img/case/route-after.webp" data-title="경로 결과 · 위험구역 알림 · 개선 후" aria-label="경로 결과 · 위험구역 알림 개선 후 화면 크게 보기"><img src="assets/img/case/route-after-thumb.webp" alt="개선 UI의 경로 결과. 같은 출발·도착, 기준 안전 우선에서 후보 경로 4개와 경로 주변 붕괴위험 지정 급경사지 1곳(단파길) 경고 박스" width="1600" height="1200" loading="lazy" decoding="async"></button></div>
+              </div>
+              <figcaption>같은 출발·도착, 기준 '안전 우선'. 후보 4개 중 점수가 가장 높은 경로(대로우선)를 골라, 경로 주변 급경사지 1곳(단파길, 경사 17.8°, 경로에서 153m) 경고</figcaption>
+            </figure>
+          </div>
+        </article>
+        <p class="docs-note" style="margin-top: var(--s3);">캡처는 2026-12-13에 로컬 개발 서버에서 같은 데이터로 직접 찍었습니다(1440×900, 2배율). 개선 전은 저장소의 최초 UI 복원 브랜치, 개선 후는 현재 UI입니다. 경로 결과는 두 화면 모두 같은 출발·도착(모란역 → 단대공원)과 같은 기준("안전 우선")입니다. 개선 UI는 후보 경로 4개를 계산해 점수가 가장 높은 경로를 고르기 때문에 옛 UI와 선택된 경로가 달라, 급경사지까지의 거리가 다르게 나옵니다(97m / 153m). 화면을 누르면 크게 볼 수 있습니다.</p>
+      </div>
+    </section>
+
+    <!-- 03 이 사이트의 설계 근거 -->
+    <section class="section" id="rationale" aria-labelledby="rat-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">03</span>Design Rationale</span>
+          <h2 id="rat-title" class="t-heading">이 포트폴리오에 적용한 UI 원칙과 근거</h2>
+          <p>"예쁘게 배치했다"가 아니라 <strong>왜 이 순서·크기·간격·색을 골랐는지</strong>를 원칙별로 정리했습니다.</p>
+        </div>
+
+        <h3 class="t-sub" style="margin-bottom: var(--s2);">원칙 → 적용 위치 → 이유</h3>
+        <div class="table-wrap reveal">
+          <table>
+            <thead><tr><th scope="col">원칙</th><th scope="col">이 사이트에서의 적용</th><th scope="col">이유</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">한 화면 한 목표</th><td data-label="적용">Hero의 목표는 "프로젝트 보기" 하나(버튼과 스테이지 카드가 같은 곳으로 이어짐). Contact 섹션의 목표는 연락 하나.</td><td data-label="이유">화면 목표가 불분명하면 레이아웃도 복잡해진다. 처음 온 사람이 가장 먼저 해야 할 일을 하나로 정했다.</td></tr>
+              <tr><th scope="row">CTA 계층 (Primary / Secondary / Text)</th><td data-label="적용">Primary 버튼은 화면당 1개. GitHub·상세 링크는 outline 또는 텍스트 스타일. 파란 Contact 밴드에서는 Primary를 흰 면으로 뒤집어 같은 위계를 유지.</td><td data-label="이유">Primary가 여럿이면 무엇을 눌러야 할지 놓친다. 3초 안에 눌러야 할 것을 알 수 있어야 한다.</td></tr>
+              <tr><th scope="row">시각적 위계 / 타이포 5단계</th><td data-label="적용">Display 40–56 · Heading 28–36 · Subheading 20 · Body 16 · Caption 13px 5단계만 사용. 핵심 수치는 Display 크기로 키워 숫자가 먼저 읽히게 했다.</td><td data-label="이유">크기·굵기·간격이 일관돼야 역할이 구분된다. 한 화면의 폰트 크기를 4~5단계로 제한했다.</td></tr>
+              <tr><th scope="row">근접성 + 8px 간격 체계</th><td data-label="적용">카드 내부 간격 &lt; 카드 사이 간격 &lt; 섹션 간격(8·16·24·32·48·64·96px).</td><td data-label="이유">가까우면 같은 그룹으로 인식된다. 간격 차이가 눈에 보여야 정보의 관계가 읽힌다.</td></tr>
+              <tr><th scope="row">공통 영역 (Common Region)</th><td data-label="적용">대표 프로젝트는 하나의 큰 카드 안에 머리말 → 수치 띠 → 본문 → 도식 순서로 묶었다.</td><td data-label="이유">경계로 둘러싼 요소는 한 묶음으로 읽힌다. 두 프로젝트의 정보가 섞이지 않는다.</td></tr>
+              <tr><th scope="row">유사성 / 일관성</th><td data-label="적용">두 대표 프로젝트 카드가 같은 구조, 기술 태그는 같은 모양, 외부 링크는 모두 ↗ 표시, 캡처는 모두 같은 브라우저 프레임.</td><td data-label="이유">같은 역할은 같은 모습이어야 학습 부담이 줄고 한 번 익히면 끝까지 통한다.</td></tr>
+              <tr><th scope="row">색 60-30-10 + 역할 토큰</th><td data-label="적용">Base 60%(흰색·옅은 회색) / Support 30%(연한 파랑·회색 테두리) / Accent 10%(파랑, 버튼·링크·핵심 강조).</td><td data-label="이유">강조색을 아껴야 중요한 행동이 눈에 띈다. 색은 "예쁜 이름"이 아니라 역할 이름 토큰으로 관리했다.</td></tr>
+              <tr><th scope="row">깊이 3단계 (Elevation)</th><td data-label="적용">flat(태그·표) / raised(일반 카드·인벤토리 슬롯) / floating(스테이지 카드·터미널·대표 프로젝트·Contact). 그림자 토큰 3개만 사용.</td><td data-label="이유">밋밋한 평면에 위계를 주되, 단계가 많으면 오히려 산만하다. 가장 중요한 덩어리만 가장 높이 띄웠다.</td></tr>
+              <tr><th scope="row">대비 4.5:1 이상 (접근성)</th><td data-label="적용">본문·링크·버튼·상태 색 모두 WCAG AA 기준 이상 (아래 표 참고). 파란 배경 밴드도 배경을 700~800 톤으로 어둡게 해 기준을 맞췄다.</td><td data-label="이유">"예쁜 색"보다 "읽히는 명도 대비"가 먼저다. 색만으로 의미를 전달하지 않도록 상태는 텍스트·아이콘과 함께 쓴다.</td></tr>
+              <tr><th scope="row">Hick 법칙 + 점진적 공개</th><td data-label="적용">트러블슈팅·한계는 펼침 영역(+/–)으로 숨기고, 대표 프로젝트는 2개로 한정. 상세 페이지는 별도 분리.</td><td data-label="이유">선택지와 정보가 많을수록 판단이 느려진다. 핵심을 먼저 보여주고 필요할 때 세부를 연다.</td></tr>
+              <tr><th scope="row">신뢰: 수치에 출처 표시</th><td data-label="적용">모든 수치 옆에 "개발 DB / 코드 기준 / 팀 전체" 범위 표시. 개인 작업이 아닌 팀 수치는 팀 전체로 구분. 첫 화면 터미널에는 저장소에서 확인한 기술 스택만 적었다.</td><td data-label="이유">포트폴리오의 숫자는 근거가 보여야 믿을 수 있다. 출처를 숨기면 좋은 수치도 의심받는다.</td></tr>
+              <tr><th scope="row">게임 요소는 기능으로 (게이미피케이션)</th><td data-label="적용">스크롤 진행률 = 헤더 아래 XP 바, 섹션 위치 = 오른쪽 스테이지 맵(HUD, 클릭하면 이동), 대표 프로젝트 = 같은 크기의 STAGE 01·02 카드, 기술 스택 = 사용한 프로젝트 수로 테두리가 진해지는 인벤토리 슬롯.</td><td data-label="이유">장식이 아니라 "지금 어디쯤인지, 무엇을 고를 수 있는지"를 알려 주는 피드백 장치로만 썼다. 두 프로젝트를 같은 크기로 둬 한쪽만 강조되지 않게 했다.</td></tr>
+              <tr><th scope="row">Fitts 법칙 / 터치 타깃</th><td data-label="적용">버튼 높이 48px, 내비게이션·펼침 헤더 터치 영역 44~48px 이상. 모바일 Contact 버튼은 전체 폭.</td><td data-label="이유">목표가 크고 가까울수록 빨리 누른다. WCAG 2.2의 최소 24×24px 기준을 넉넉히 넘겼다.</td></tr>
+              <tr><th scope="row">Affordance · Signifier</th><td data-label="적용">버튼은 면·테두리, 링크는 파란 밑줄, 펼침은 +/– 표시, 외부 링크는 ↗, 링크 카드는 hover 시 떠오르고, 스테이지 카드는 마우스를 따라 기울며 "ENTER" 표시가 채워짐.</td><td data-label="이유">설명하지 않아도 클릭 가능한지 알 수 있어야 한다. 좋은 UI는 행동을 가르치지 않고 보이게 만든다.</td></tr>
+              <tr><th scope="row">Feedback · 상태 설계</th><td data-label="적용">모든 버튼에 Default / Hover / Focus / Pressed / Disabled 상태. 현재 위치는 내비게이션에 표시, 스크롤하면 헤더에 경계선.</td><td data-label="이유">사용자는 자신의 행동이 전달됐는지 즉시 알고 싶어 한다. 상태 설계가 피드백의 가장 기본이다.</td></tr>
+              <tr><th scope="row">모션은 의미 있을 때만</th><td data-label="적용">상태 변화 150ms, 섹션 등장 600ms, 숫자 카운트 1.2초, 터미널 타이핑, 배경 노드 네트워크. 배경은 화면 밖이거나 탭이 숨겨지면 멈춘다. "동작 줄이기" 설정이면 모두 끄고 최종 상태를 바로 보여 주며, JS가 꺼져도 내용은 모두 보인다.</td><td data-label="이유">모션은 시선을 안내할 때만 쓴다. 멀미·주의 분산을 겪는 사용자를 위해 시스템 설정을 존중한다.</td></tr>
+              <tr><th scope="row">접근성 기본기</th><td data-label="적용">본문 바로가기, 키보드 포커스 표시, 현재 위치 표시, 이미지 대체 텍스트, 모바일 메뉴 키보드(Esc) 지원, 모바일에서 표를 카드로 재배치.</td><td data-label="이유">누구나 이해하고 사용할 수 있어야 한다. 접근성은 별도 단계가 아니라 설계에 처음부터 포함한다.</td></tr>
+              <tr><th scope="row">시선 흐름 (Z · F 패턴)</th><td data-label="적용">Hero는 Z 패턴(브랜드 → 내비 → 제목 → 터미널 → CTA → 스테이지 선택), 프로젝트 영역은 왼쪽 정렬 축을 유지한 F 패턴.</td><td data-label="이유">시선 흐름의 끝에는 다음 행동이 있어야 한다. 정렬 축은 섹션당 1~2개로 줄여 안정감을 준다.</td></tr>
+              <tr><th scope="row">피크-엔드 / 익숙함 (Jacob)</th><td data-label="적용">상단 고정 내비게이션 + 마지막은 파란 Contact 밴드로 마무리. 로고는 항상 홈으로 연결.</td><td data-label="이유">처음과 마지막 경험이 더 오래 남는다. 이미 익숙한 사이트 구조를 따르면 학습 비용이 없다.</td></tr>
+              <tr><th scope="row">반응형 (Desktop · Tablet · Mobile)</th><td data-label="적용">12컬럼 그리드가 960px에서 1~2열, 600px에서 1열로 재배치. 수치 띠는 4칸 → 2칸, 데이터 흐름 도식은 가로 → 세로. 모바일은 메뉴 버튼으로 전환.</td><td data-label="이유">화면을 줄이는 게 아니라 사용 맥락에 맞춰 정보 구조를 재배치한다.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="t-sub" style="margin: var(--s6) 0 var(--s2);">색 토큰과 대비율</h3>
+        <div class="swatches reveal">
+          <div class="swatch"><i style="background:#2563EB"></i><div><b>primary-600</b>#2563EB · Accent<br>흰 배경 위 <span class="ratio">5.17:1</span></div></div>
+          <div class="swatch"><i style="background:#1D4ED8"></i><div><b>primary-700</b>#1D4ED8 · Hover<br>흰 글자 <span class="ratio">6.70:1</span></div></div>
+          <div class="swatch"><i style="background:#1E40AF"></i><div><b>primary-800</b>#1E40AF · Pressed<br>흰 글자 <span class="ratio">8.72:1</span></div></div>
+          <div class="swatch"><i style="background:#EFF6FF"></i><div><b>primary-50</b>#EFF6FF · Support<br>800 텍스트 <span class="ratio">8.01:1</span></div></div>
+          <div class="swatch"><i style="background:#0F172A"></i><div><b>text-primary</b>#0F172A<br>흰 배경 위 <span class="ratio">17.85:1</span></div></div>
+          <div class="swatch"><i style="background:#475569"></i><div><b>text-secondary</b>#475569<br>흰 배경 위 <span class="ratio">7.58:1</span></div></div>
+          <div class="swatch"><i style="background:#15803D"></i><div><b>success</b>#15803D<br>흰 배경 위 <span class="ratio">5.02:1</span></div></div>
+          <div class="swatch"><i style="background:#B45309"></i><div><b>warning</b>#B45309<br>흰 배경 위 <span class="ratio">5.02:1</span></div></div>
+          <div class="swatch"><i style="background:#DC2626"></i><div><b>error</b>#DC2626<br>흰 배경 위 <span class="ratio">4.83:1</span></div></div>        </div>
+        <p class="t-caption" style="margin-top: var(--s1);">대비율은 WCAG 2.x 상대 휘도 공식으로 계산했고, 일반 텍스트 기준(4.5:1)을 모두 넘깁니다.</p>
+
+        <h3 class="t-sub" style="margin: var(--s6) 0 var(--s2);">60-30-10 비율</h3>
+        <div class="proportion" role="img" aria-label="색 비율: Base 60%, Support 30%, Accent 10%">
+          <div style="flex:60; background:#F8FAFC;">Base 60%</div>
+          <div style="flex:30; background:#EFF6FF; color:#1E40AF;">Support 30%</div>
+          <div style="flex:10; background:#2563EB; color:#fff;">10%</div>
+        </div>
+
+        <h3 class="t-sub" style="margin: var(--s6) 0 var(--s2);">깊이 3단계</h3>
+        <div class="elev-demo">
+          <div style="box-shadow:none;"><b>flat</b>태그 · 표 · 정보 카드</div>
+          <div style="box-shadow: var(--shadow);"><b>raised</b>일반 카드 · 인벤토리 슬롯</div>
+          <div style="box-shadow: var(--shadow-xl);"><b>floating</b>스테이지 카드 · 터미널 · Contact</div>
+        </div>
+
+        <div class="grid" style="margin-top: var(--s6);">
+          <div class="col-6">
+            <h3 class="t-sub" style="margin-bottom: var(--s2);">타이포그래피 5단계</h3>
+            <div class="card card--flat type-sample">
+              <p class="t-display" style="font-size: 2.5rem;">Display 40–56</p>
+              <p class="t-heading">Heading 28–36</p>
+              <p class="t-sub">Subheading 20</p>
+              <p class="t-body">Body 16 — 본문은 읽기 편한 크기와 줄 간격을 유지합니다.</p>
+              <p class="t-caption">Caption 13 — 메타 정보와 보조 설명</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <h3 class="t-sub" style="margin-bottom: var(--s2);">버튼 상태 설계</h3>
+            <div class="card card--flat">
+              <div class="states">
+                <div class="state-demo"><button class="btn btn--primary" type="button" tabindex="-1">저장하기</button>Default</div>
+                <div class="state-demo"><button class="btn btn--primary is-hover" type="button" tabindex="-1">저장하기</button>Hover</div>
+                <div class="state-demo"><button class="btn btn--primary is-focus" type="button" tabindex="-1">저장하기</button>Focus</div>
+                <div class="state-demo"><button class="btn btn--primary is-pressed" type="button" tabindex="-1">저장하기</button>Pressed</div>
+                <div class="state-demo"><button class="btn btn--primary" type="button" tabindex="-1" disabled>저장하기</button>Disabled</div>
+              </div>
+              <div class="states" style="margin-top: var(--s3);">
+                <div class="state-demo"><button class="btn btn--secondary" type="button" tabindex="-1">자세히</button>Secondary</div>
+                <div class="state-demo"><button class="btn btn--text" type="button" tabindex="-1">더보기</button>Text</div>
+              </div>
+              <p class="t-caption" style="margin-top: var(--s3);">위 버튼은 상태 설명용 데모입니다. 실제 화면에서 Primary 버튼은 화면당 1개만 사용합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin-top: var(--s8);">
+          <a class="btn btn--primary" href="index.html#projects">대표 프로젝트 보러 가기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year">2026</span> 김령균. All rights reserved.</span>
+      <span><a href="index.html">포트폴리오 메인으로</a></span>
+    </div>
+  </footer>
+
+  <!-- 화면 크게 보기 모달: 맞춤 / 확대(스크롤로 이동) 전환 -->
+  <dialog class="video-modal diagram-modal" id="diagram-modal" aria-labelledby="diagram-modal-title">
+    <div class="video-modal-bar">
+      <p class="video-modal-title" id="diagram-modal-title">화면</p>
+      <div class="diagram-modal-actions">
+        <button class="diagram-btn" type="button" data-zoom aria-pressed="false">확대</button>
+        <a class="diagram-btn" href="#" data-original-link target="_blank" rel="noopener">원본 이미지 <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+        <button class="video-modal-close" type="button" data-close aria-label="화면 닫기">✕</button>
+      </div>
+    </div>
+    <div class="diagram-stage" tabindex="0"><img alt="" decoding="async"></div>
+    <p class="video-modal-note">그림을 누르거나 "확대"를 누르면 크게 보이고, 스크롤로 이동할 수 있습니다.</p>
+  </dialog>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
